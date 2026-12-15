@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bacsihoang.buudien.workers.dev/sitemap.xml
