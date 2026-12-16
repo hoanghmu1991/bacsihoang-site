@@ -1,0 +1,55 @@
+:root{--accent:#B23A48;--accent-deep:#9E2F3C;--ink:#1F2A2E;--muted:#55636A;--line:#F1DDD6;--blush:#FCE9E4;--rose-soft:#F8E1E6;--bg:#FFF9F6;--note:#FDF1F3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
+a{color:var(--accent-deep)}a:hover{color:#7E2430}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:rgba(255,249,246,.96);position:sticky;top:0;z-index:20}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo{width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;flex:none}
+.brand b{display:block;font-size:17px;line-height:1.3}.brand small{font-size:13px;color:var(--muted);line-height:1.3}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;border-radius:999px;padding:12px 20px;min-height:44px;background:var(--accent);color:#fff}
+.btn:hover{background:var(--accent-deep);color:#fff}
+.crumbs{font-size:14px;color:var(--muted);padding:24px 0 0}
+.crumbs a{color:var(--muted)}
+article{max-width:760px;margin:0 auto;padding:16px 20px 56px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;color:var(--accent-deep);text-transform:uppercase;letter-spacing:1px;margin-top:20px}
+h1{font-size:clamp(30px,4.6vw,42px);line-height:1.2;margin:10px 0 14px;letter-spacing:-.3px}
+.meta{font-size:14px;color:var(--muted);margin:0 0 24px}
+.lead{font-size:19px;color:#33424A;margin:0 0 24px}
+h2{font-size:clamp(23px,3vw,28px);line-height:1.3;margin:40px 0 12px}
+h3{font-size:19px;line-height:1.4;margin:28px 0 8px}
+p,li{font-size:17px}
+p{margin:0 0 14px}
+ul,ol{padding-left:22px;margin:0 0 16px}
+li{margin-bottom:6px}
+.box{background:var(--note);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:20px 0}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.box-title{font-weight:700;margin-bottom:6px}
+.key{background:#fff;border-left:0;border:1px solid var(--line)}
+.warn{background:#FFF6E5;border-color:#F2D9A6}
+.table-wrap{overflow-x:auto;margin:16px 0 20px;border:1px solid var(--line);border-radius:14px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:15.5px;line-height:1.55}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line)}
+th{background:var(--blush);font-weight:600}
+tr:last-child td{border-bottom:0}
+caption{caption-side:top;text-align:left;font-weight:600;padding:12px 14px 4px;font-size:15px}
+.refs{font-size:15px;color:#3E4B52}
+.refs li{font-size:15px}
+.disclaimer{margin-top:40px;padding:20px 22px;border-radius:18px;background:#F3F5F5;border:1px solid #DCE2E4;font-size:15px;color:#3E4B52}
+.disclaimer p{font-size:15px}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.more a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-weight:600;font-size:16px;line-height:1.45}
+.more a:hover{border-color:var(--accent)}
+.cta{margin-top:36px;background:var(--accent);color:#fff;border-radius:22px;padding:24px}
+.cta p{color:#FBE9EC;margin-bottom:14px}
+.cta a.light{background:#fff;color:var(--accent-deep)}
+footer{border-top:1px solid var(--line);padding:28px 0 96px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-direction:column;gap:8px}
+footer p{font-size:14px;margin:0}
+.float{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;gap:10px;z-index:30}
+.float a{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:13px;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.float .f-zalo{background:#0068FF}.float .f-call{background:var(--accent)}
+:focus-visible{outline:3px solid #0068FF;outline-offset:2px}
+@media (max-width:600px){.bar .btn{display:none}}

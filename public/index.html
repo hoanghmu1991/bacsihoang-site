@@ -141,7 +141,7 @@ input:focus{outline:2px solid var(--accent);border-color:var(--accent)}
 form button{font:inherit;font-weight:600;font-size:16px;background:var(--ink);color:#fff;border:none;border-radius:999px;padding:16px;cursor:pointer}
 .note{font-size:14px;color:var(--muted);min-height:20px}
 footer{padding:32px 0 96px;font-size:14px;color:var(--muted)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer .wrap{display:flex;flex-direction:column;gap:8px;line-height:1.6}
 /* floating buttons */
 .float{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;gap:10px;z-index:30}
 .float a{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:13px;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
@@ -256,10 +256,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <button class="chip" type="button" data-cat="hts" aria-pressed="false">Hỗ trợ sinh sản</button>
 </div>
 <div class="grid posts" id="pro-list">
-<a class="card post" data-cat="san" href="#chuyen-mon"><span class="eyebrow">Sản khoa</span><span class="t">Nhiễm liên cầu khuẩn nhóm B ở sản phụ: sàng lọc và dự phòng</span><span class="read">Đọc bài →</span></a>
-<a class="card post" data-cat="san" href="#chuyen-mon"><span class="eyebrow">Sản khoa</span><span class="t">Giảm đau ngoài màng cứng trong chuyển dạ: tổng quan bằng chứng</span><span class="read">Đọc bài →</span></a>
-<a class="card post" data-cat="tsinh" href="#chuyen-mon"><span class="eyebrow">Chẩn đoán trước sinh</span><span class="t">Thalassemia: tư vấn di truyền và chẩn đoán trước sinh</span><span class="read">Đọc bài →</span></a>
-<a class="card post" data-cat="phu" href="#chuyen-mon"><span class="eyebrow">Phụ khoa</span><span class="t">U xơ tử cung: khi nào theo dõi, khi nào can thiệp?</span><span class="read">Đọc bài →</span></a>
+<a class="card post" data-cat="san" href="/bai-viet/lien-cau-khuan-nhom-b/"><span class="eyebrow">Sản khoa</span><span class="t">Nhiễm liên cầu khuẩn nhóm B ở sản phụ: sàng lọc và dự phòng</span><span class="read">Đọc bài →</span></a>
+<a class="card post" data-cat="san" href="/bai-viet/giam-dau-ngoai-mang-cung/"><span class="eyebrow">Sản khoa</span><span class="t">Giảm đau ngoài màng cứng trong chuyển dạ: tổng quan bằng chứng</span><span class="read">Đọc bài →</span></a>
+<a class="card post" data-cat="tsinh" href="/bai-viet/thalassemia/"><span class="eyebrow">Chẩn đoán trước sinh</span><span class="t">Thalassemia: tư vấn di truyền và chẩn đoán trước sinh</span><span class="read">Đọc bài →</span></a>
+<a class="card post" data-cat="phu" href="/bai-viet/u-xo-tu-cung/"><span class="eyebrow">Phụ khoa</span><span class="t">U xơ tử cung: khi nào theo dõi, khi nào can thiệp?</span><span class="read">Đọc bài →</span></a>
 </div>
 <p class="note" id="pro-empty" hidden>Chưa có bài viết trong chủ đề này.</p>
 </div>
@@ -285,6 +285,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <label>Số điện thoại<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="09xx xxx xxx" required></label>
 <label>Tuần thai hoặc lý do khám<input name="reason" type="text" placeholder="Ví dụ: thai 12 tuần, muốn sàng lọc"></label>
 <button type="submit">Gửi qua Zalo cho bác sĩ</button>
+<p class="note" style="margin:0">Biểu mẫu chỉ dùng để đặt lịch, không dùng cho tình huống cấp cứu. Khi ra máu, đau bụng nhiều, vỡ ối, thai máy giảm hoặc có dấu hiệu bất thường, hãy gọi <b>115</b> hoặc đến cơ sở y tế gần nhất.</p>
 <p class="note" id="booking-note" role="status"></p>
 </form>
 </div>
@@ -294,7 +295,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <footer>
 <div class="wrap">
 <span>© 2026 ThS.BS Trần Văn Hoàng · Số 8 Trịnh Đình Cửu, Hà Nội · 0356 259 367</span>
-<span>Thông tin trên trang chỉ để tham khảo, không thay thế thăm khám trực tiếp.</span>
+<span>Thông tin trên website chỉ nhằm mục đích tham khảo và giáo dục sức khỏe, không thay thế chẩn đoán hay điều trị của bác sĩ trực tiếp khám. Website thể hiện quan điểm cá nhân của bác sĩ, không đại diện cho Bệnh viện Bưu điện. Cấp cứu: gọi 115. <a href="/mien-tru-trach-nhiem/">Điều khoản và miễn trừ trách nhiệm</a></span>
 </div>
 </footer>
 
