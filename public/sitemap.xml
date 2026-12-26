@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://bacsihoang.buudien.workers.dev/hoi-dap/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://bacsihoang.buudien.workers.dev/bai-viet/tien-san-giat/</loc>
@@ -75,5 +75,13 @@
   <url>
     <loc>https://bacsihoang.buudien.workers.dev/bai-viet/u-nang-buong-trung/</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://bacsihoang.buudien.workers.dev/bai-viet/nhau-tien-dao/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bacsihoang.buudien.workers.dev/bai-viet/viem-am-dao/</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>
