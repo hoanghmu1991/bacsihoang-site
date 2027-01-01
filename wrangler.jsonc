@@ -1,5 +1,6 @@
 {
   "name": "bacsihoang",
+  "main": "./src/index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "routes": [
@@ -7,6 +8,8 @@
     { "pattern": "www.bacsitranvanhoang.com.vn", "custom_domain": true }
   ],
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
   }
 }
